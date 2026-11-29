@@ -4,10 +4,10 @@ name: Playwright Tests
 
 on:
   push:
-    branches: [main, master]
+    branches: [main, master, Abdullah]
 
   pull_request:
-    branches: [main, master]
+    branches: [main, master, Abdullah]
 
   # Runs every day at 1:00 AM Bangladesh time (7:00 PM UTC)
   schedule:
