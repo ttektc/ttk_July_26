@@ -9,9 +9,9 @@ on:
   pull_request:
     branches: [main, master, Abdullah]
 
-  # Runs every day at 1:00 AM Bangladesh time (7:00 PM UTC)
+  # Runs every day at 1:00 AM EST time (6:00 AM UTC)
   schedule:
-    - cron: '0 19 * * *'
+    - cron: '0 06 * * *'
 
   # Allow manual execution
   workflow_dispatch:
